@@ -1,0 +1,95 @@
+{
+  "contacts": [
+    {
+      "id": "c_1784072374231_badgr",
+      "name": "Emmanuel",
+      "phone": "+2347041221272",
+      "tags": []
+    },
+    {
+      "id": "c_1784185987539_ijpvd",
+      "name": "New contact",
+      "phone": "+23456789",
+      "tags": []
+    }
+  ],
+  "automations": [
+    {
+      "id": "auto_1784072415346_mn5r0",
+      "name": "Shipping",
+      "type": "sms",
+      "message": "Your shipping is due by 9AM",
+      "scheduledTime": "2026-07-14T23:43:20.452Z",
+      "sendTo": "+2347041221272",
+      "status": "sent",
+      "createdAt": "2026-07-14T23:40:15.346Z"
+    },
+    {
+      "id": "auto_1784167224992_7wlwx",
+      "name": "Demo",
+      "type": "sms",
+      "message": "This is a demo automated reminder",
+      "scheduledTime": "2026-07-16T02:02:00.000Z",
+      "sendTo": "+2347041221272",
+      "status": "sent",
+      "createdAt": "2026-07-16T02:00:24.992Z"
+    },
+    {
+      "id": "auto_1784168827133_7uoqk",
+      "name": "Direct SMS to +15005550006",
+      "type": "sms",
+      "message": "Test message from automated test",
+      "scheduledTime": "2026-07-16T02:27:07.133Z",
+      "sendTo": "+15005550006",
+      "status": "failed",
+      "createdAt": "2026-07-16T02:27:07.133Z",
+      "error": "Permission to send an SMS has not been enabled for the region indicated by the 'To' number: +1500555XXXX"
+    },
+    {
+      "id": "auto_1784168895230_hpzhr",
+      "name": "Direct SMS to +2347041221272",
+      "type": "sms",
+      "message": "Hello from autoNotify test to +2347041221272",
+      "scheduledTime": "2026-07-16T02:28:15.231Z",
+      "sendTo": "+2347041221272",
+      "status": "sent",
+      "createdAt": "2026-07-16T02:28:15.231Z"
+    },
+    {
+      "id": "auto_1784186008280_qxyyn",
+      "name": "good",
+      "type": "sms",
+      "message": "here is it",
+      "scheduledTime": "2026-07-16T07:13:00.000Z",
+      "sendTo": "all",
+      "status": "pending",
+      "createdAt": "2026-07-16T07:13:28.280Z"
+    },
+    {
+      "id": "auto_1784186009289_afmz7",
+      "name": "good",
+      "type": "sms",
+      "message": "here is it",
+      "scheduledTime": "2026-07-16T07:13:00.000Z",
+      "sendTo": "all",
+      "status": "pending",
+      "createdAt": "2026-07-16T07:13:29.290Z"
+    },
+    {
+      "id": "auto_1784186163713_x2e2v",
+      "name": "good",
+      "type": "sms",
+      "message": "here is it",
+      "scheduledTime": "2026-07-16T07:17:00.000Z",
+      "sendTo": "+2347041221272",
+      "status": "pending",
+      "createdAt": "2026-07-16T07:16:03.713Z"
+    }
+  ],
+  "stats": {
+    "contacts": 2,
+    "queued": 3,
+    "sent": 3,
+    "failed": 1
+  }
+}
